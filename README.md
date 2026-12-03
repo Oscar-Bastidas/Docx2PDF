@@ -1,3 +1,6 @@
+How to run the program after it's been compiled:
+java -cp docx2pdf-1.0-SNAPSHOT.jar docx2pdf.Main > outfile.txt 2>&1
+
 <p align="center">
         <img src="https://github.com/e-reznik/Docx2PDF/workflows/Java%20CI%20with%20Maven/badge.svg" />
         <img src="https://img.shields.io/github/commit-activity/y/e-reznik/Docx2PDF" />
@@ -65,3 +68,4 @@ WARNING: Font "Times New Roman" could not be found in /home/user/docs/fonts/
 Oct 08, 2020 4:28:44 PM Converter highlightText
 WARNING: java.lang.NumberFormatException: darkCyan could not be recognized as a valid color
 ```
+Git-Hub URL where original code repository was acquired: https://github.com/e-reznik/Docx2PDF/blob/master/README.md
